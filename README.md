@@ -1,0 +1,2 @@
+# Tamil-Nadu-Dam-Infrastructure-Analysis-Dashboard
+This project analyzes government-published data on dams in Tamil Nadu using Excel and Power BI. Dams play a critical role in irrigation, hydroelectric power generation, and water storage. This project aims to analyze dam-related data to understand distribution patterns, storage capacities &amp; historical development trends using data analytics tools.
